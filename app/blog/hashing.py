@@ -11,3 +11,14 @@ class Hash:
     def verify(plain_password, hashed_password):
         return pwd_cxt.verify(plain_password, hashed_password)
 
+
+class HashPASSWORD:
+    @staticmethod
+    def bcrypt(password: str):
+        return pwd_cxt.hash(password)
+
+    @staticmethod
+    def verify(plain_password, hashed_password):
+        return pwd_cxt.verify(plain_password, hashed_password)
+    
+
